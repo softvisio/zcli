@@ -1,5 +1,23 @@
 # Changelog
 
+### v4.24.0 (2026-11-29)
+
+**New features**:
+
+- \[MINOR] feat: add circular dependencies scanner (● [40e72d5](https://github.com/softvisio/zcli/commit/40e72d50); 👬 zdm)
+
+- \[MINOR] feat: format circular dependency reports as markdown (● [6d76902](https://github.com/softvisio/zcli/commit/6d76902f); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [4826454](https://github.com/softvisio/zcli/commit/48264546), [743dbcd](https://github.com/softvisio/zcli/commit/743dbcd0); 👬 zdm)
+
+- docs: clarify circular dependencies command title (● [2c8174a](https://github.com/softvisio/zcli/commit/2c8174ac); 👬 zdm)
+
+- style: improve circular dependency report formatting (● [28e3a06](https://github.com/softvisio/zcli/commit/28e3a060); 👬 zdm)
+
+Compare with the previous release: [v4.23.6...v4.24.0](https://github.com/softvisio/zcli/compare/v4.23.6...v4.24.0)
+
 ### v4.23.6 (2026-11-28)
 
 **Other changes**:
