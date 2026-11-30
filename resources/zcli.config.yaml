@@ -116,11 +116,6 @@ commits:
       description: Used for changes to documentation, comments, or API descriptions.
       requireScope: true
       strictScope: true
-    style:
-      title: Code formatting and style-only changes
-      description: Is for cosmetic changes to code that do not affect its behavior. Style changes are purely superficial and do not affect the structure, semantics, or functionality of the code.
-      requireScope: true
-      strictScope: true
 
   scopes: ~
 
