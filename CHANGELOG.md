@@ -1,5 +1,33 @@
 # Changelog
 
+### v4.25.0 (2026-12-01)
+
+**New features**:
+
+- \[MINOR] feat: add granular package listing filters (● [8c10ac4](https://github.com/softvisio/zcli/commit/8c10ac4f); 👬 zdm)
+
+- \[MINOR] feat: add pending package filter option (● [756a1ac](https://github.com/softvisio/zcli/commit/756a1ac0); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove style type from conventional commits (● [4f8334c](https://github.com/softvisio/zcli/commit/4f8334c0); 👬 zdm)
+
+- \[PATCH] fix: update eslint stylistic rules (● [8ea5003](https://github.com/softvisio/zcli/commit/8ea50039), [331a0f0](https://github.com/softvisio/zcli/commit/331a0f0e); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: refactor tar api (● [65e0ab6](https://github.com/softvisio/zcli/commit/65e0ab65); 👬 zdm)
+
+**Other changes**:
+
+- chore: lint (● [9a6a8c1](https://github.com/softvisio/zcli/commit/9a6a8c10); 👬 zdm)
+
+- chore(deps): update @stylistic/eslint-plugin to v6 (● [f717330](https://github.com/softvisio/zcli/commit/f7173305); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [ccdf571](https://github.com/softvisio/zcli/commit/ccdf5716), [d77391c](https://github.com/softvisio/zcli/commit/d77391c7), [f03e967](https://github.com/softvisio/zcli/commit/f03e967e), [0742d62](https://github.com/softvisio/zcli/commit/0742d62f); 👬 zdm)
+
+Compare with the previous release: [v4.24.0...v4.25.0](https://github.com/softvisio/zcli/compare/v4.24.0...v4.25.0)
+
 ### v4.24.0 (2026-11-29)
 
 **New features**:
