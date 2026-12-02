@@ -1,5 +1,19 @@
 # Changelog
 
+### v4.25.1 (2026-12-02)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: replace tar listing with extraction in deb repository (● [dcdf14c](https://github.com/softvisio/zcli/commit/dcdf14cd); 👬 zdm)
+
+**Other changes**:
+
+- chore: remove deprecated eslint disable-comments rule (● [0c167a5](https://github.com/softvisio/zcli/commit/0c167a56); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [e030f67](https://github.com/softvisio/zcli/commit/e030f67a), [47750d7](https://github.com/softvisio/zcli/commit/47750d75); 👬 zdm)
+
+Compare with the previous release: [v4.25.0...v4.25.1](https://github.com/softvisio/zcli/compare/v4.25.0...v4.25.1)
+
 ### v4.25.0 (2026-12-01)
 
 **New features**:
