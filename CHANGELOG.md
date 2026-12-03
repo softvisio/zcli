@@ -1,5 +1,19 @@
 # Changelog
 
+### v4.25.3 (2026-12-03)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix lintreport table margin (● [3d5eab5](https://github.com/softvisio/zcli/commit/3d5eab5f); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): update cssnano to v10 and adapt plugin options (● [f7213a5](https://github.com/softvisio/zcli/commit/f7213a54); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [5eab7bd](https://github.com/softvisio/zcli/commit/5eab7bda), [012d9e8](https://github.com/softvisio/zcli/commit/012d9e85), [0166747](https://github.com/softvisio/zcli/commit/01667478), [52fb4f7](https://github.com/softvisio/zcli/commit/52fb4f70), [5a6d385](https://github.com/softvisio/zcli/commit/5a6d385e); 👬 zdm)
+
+Compare with the previous release: [v4.25.2...v4.25.3](https://github.com/softvisio/zcli/compare/v4.25.2...v4.25.3)
+
 ### v4.25.2 (2026-12-03)
 
 **Bug fixes**:
