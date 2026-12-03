@@ -1,5 +1,19 @@
 # Changelog
 
+### v4.25.2 (2026-12-03)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix glob api (● [fbb2910](https://github.com/softvisio/zcli/commit/fbb29104); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [039a9c3](https://github.com/softvisio/zcli/commit/039a9c3e); 👬 zdm)
+
+- docs: remove punctuation from yes option description (● [1a02ec0](https://github.com/softvisio/zcli/commit/1a02ec0a); 👬 zdm)
+
+Compare with the previous release: [v4.25.1...v4.25.2](https://github.com/softvisio/zcli/compare/v4.25.1...v4.25.2)
+
 ### v4.25.1 (2026-12-02)
 
 **Code refactoring**:
