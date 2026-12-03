@@ -51,7 +51,7 @@
         "@prettier/plugin-xml": "^3.4.1",
         "@stylistic/eslint-plugin": "^6.0.0",
         "@vue/compiler-sfc": "^3.2.36",
-        "cssnano": "^9.0.0",
+        "cssnano": "^10.0.0",
         "editorconfig": "^4.0.0",
         "eslint": "^10.0.0",
         "eslint-plugin-de-morgan": "^2.1.2",
