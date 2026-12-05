@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.5 (2026-12-05)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use rootDir for git package lookup (● [5306455](https://github.com/softvisio/zcli/commit/53064557); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [4ed8aa6](https://github.com/softvisio/zcli/commit/4ed8aa66), [57959c4](https://github.com/softvisio/zcli/commit/57959c40), [d3c8bf7](https://github.com/softvisio/zcli/commit/d3c8bf7a), [8b5653a](https://github.com/softvisio/zcli/commit/8b5653ae); 👬 zdm)
+
+Compare with the previous release: [v4.25.4...v4.25.5](https://github.com/softvisio/zcli/compare/v4.25.4...v4.25.5)
+
 ### v4.25.4 (2026-12-04)
 
 **Other changes**:
