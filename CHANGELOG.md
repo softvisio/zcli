@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.8 (2026-12-10)
+
+**Bug fixes**:
+
+- \[PATCH] fix: throw component load failures as strings (● [1b4b41e](https://github.com/softvisio/zcli/commit/1b4b41e2); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [4a402a2](https://github.com/softvisio/zcli/commit/4a402a2d); 👬 zdm)
+
+Compare with the previous release: [v4.25.7...v4.25.8](https://github.com/softvisio/zcli/compare/v4.25.7...v4.25.8)
+
 ### v4.25.7 (2026-12-10)
 
 **Other changes**:
