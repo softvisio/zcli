@@ -6,8 +6,8 @@ const { "default": Components } = await import( options.componentsUrl ),
     components = new Components( options.appUrl );
 
 // load app components
-var res = components.load();
-if ( !res.ok ) throw res;
+let res = components.load();
+if ( !res.ok ) throw res + "";
 
 const data = {};
 
