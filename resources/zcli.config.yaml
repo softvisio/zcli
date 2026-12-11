@@ -126,4 +126,4 @@ docs:
     api:
       url: wss://localhost/
     rpc:
-      url: ws://localhost:81/
+      url: ws://localhost/
