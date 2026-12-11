@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.10 (2026-12-11)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix default ports (● [87fba93](https://github.com/softvisio/zcli/commit/87fba938); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [bdd9a42](https://github.com/softvisio/zcli/commit/bdd9a420); 👬 zdm)
+
+Compare with the previous release: [v4.25.9...v4.25.10](https://github.com/softvisio/zcli/compare/v4.25.9...v4.25.10)
+
 ### v4.25.9 (2026-12-10)
 
 **Other changes**:
