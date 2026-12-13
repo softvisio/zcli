@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.13 (2026-12-13)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use async load env (● [fd6c217](https://github.com/softvisio/zcli/commit/fd6c2174); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [af7827e](https://github.com/softvisio/zcli/commit/af7827e9), [c3d2e26](https://github.com/softvisio/zcli/commit/c3d2e26e); 👬 zdm)
+
+Compare with the previous release: [v4.25.12...v4.25.13](https://github.com/softvisio/zcli/compare/v4.25.12...v4.25.13)
+
 ### v4.25.12 (2026-12-12)
 
 **Other changes**:
