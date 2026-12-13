@@ -1,5 +1,15 @@
 # Changelog
 
+### v4.25.15 (2026-12-13)
+
+**Other changes**:
+
+- chore(deps): update eslint-plugin-unicorn to 81.0.0 (● [811f58b](https://github.com/softvisio/zcli/commit/811f58ba); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [162460e](https://github.com/softvisio/zcli/commit/162460ea); 👬 zdm)
+
+Compare with the previous release: [v4.25.14...v4.25.15](https://github.com/softvisio/zcli/compare/v4.25.14...v4.25.15)
+
 ### v4.25.14 (2026-12-13)
 
 **Other changes**:
