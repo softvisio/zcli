@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.18 (2026-12-14)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename http server address option (● [e744f14](https://github.com/softvisio/zcli/commit/e744f14b); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [c44844d](https://github.com/softvisio/zcli/commit/c44844d8); 👬 zdm)
+
+Compare with the previous release: [v4.25.17...v4.25.18](https://github.com/softvisio/zcli/compare/v4.25.17...v4.25.18)
+
 ### v4.25.17 (2026-12-14)
 
 **Bug fixes**:
