@@ -1,5 +1,21 @@
 # Changelog
 
+### v4.25.17 (2026-12-14)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct copilot connection hostname option (● [0538f35](https://github.com/softvisio/zcli/commit/0538f35c); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename host settings to hostname (● [bb62b9d](https://github.com/softvisio/zcli/commit/bb62b9d3); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [9f439b4](https://github.com/softvisio/zcli/commit/9f439b41); 👬 zdm)
+
+Compare with the previous release: [v4.25.16...v4.25.17](https://github.com/softvisio/zcli/compare/v4.25.16...v4.25.17)
+
 ### v4.25.16 (2026-12-13)
 
 **Other changes**:
