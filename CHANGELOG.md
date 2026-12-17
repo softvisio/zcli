@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.22 (2026-12-17)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: use ansi header formatting for table titles (● [dfa60f9](https://github.com/softvisio/zcli/commit/dfa60f9e); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [34c0c8f](https://github.com/softvisio/zcli/commit/34c0c8f0), [cd1f0ba](https://github.com/softvisio/zcli/commit/cd1f0baf); 👬 zdm)
+
+Compare with the previous release: [v4.25.21...v4.25.22](https://github.com/softvisio/zcli/compare/v4.25.21...v4.25.22)
+
 ### v4.25.21 (2026-12-17)
 
 **Other changes**:
