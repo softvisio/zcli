@@ -1,5 +1,15 @@
 # Changelog
 
+### v4.25.21 (2026-12-17)
+
+**Other changes**:
+
+- chore: adjust eslint prefer-const destructuring rule (● [b5c375b](https://github.com/softvisio/zcli/commit/b5c375b9); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [5823371](https://github.com/softvisio/zcli/commit/5823371c); 👬 zdm)
+
+Compare with the previous release: [v4.25.20...v4.25.21](https://github.com/softvisio/zcli/compare/v4.25.20...v4.25.21)
+
 ### v4.25.20 (2026-12-16)
 
 **Other changes**:
