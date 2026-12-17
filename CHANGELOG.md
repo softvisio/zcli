@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.23 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: handle staged filenames safely in pre-commit hook (● [1801d13](https://github.com/softvisio/zcli/commit/1801d139); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: use git filters for staged file linting (● [7ac7e14](https://github.com/softvisio/zcli/commit/7ac7e14b); 👬 zdm)
+
+Compare with the previous release: [v4.25.22...v4.25.23](https://github.com/softvisio/zcli/compare/v4.25.22...v4.25.23)
+
 ### v4.25.22 (2026-12-17)
 
 **Code refactoring**:
