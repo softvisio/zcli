@@ -1,5 +1,29 @@
 # Changelog
 
+### v4.25.25 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove commit details from changelog entries (● [dd79ff9](https://github.com/softvisio/zcli/commit/dd79ff91); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: simplify changelog header creation (● [6c14416](https://github.com/softvisio/zcli/commit/6c144162); 👬 zdm)
+
+- \[PATCH] refactor: simplify git changelog result declaration (● [fde30ae](https://github.com/softvisio/zcli/commit/fde30ae7); 👬 zdm)
+
+- \[PATCH] refactor: use let for changelog result variable (● [ef3277e](https://github.com/softvisio/zcli/commit/ef3277e9); 👬 zdm)
+
+- \[PATCH] refactor: use release changelog formatting (● [aaa63e7](https://github.com/softvisio/zcli/commit/aaa63e73); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [6a463fc](https://github.com/softvisio/zcli/commit/6a463fce), [ad37234](https://github.com/softvisio/zcli/commit/ad372341); 👬 zdm)
+
+- docs: change changelog section headings to markdown h1 (● [2eed999](https://github.com/softvisio/zcli/commit/2eed9995); 👬 zdm)
+
+Compare with the previous release: [v4.25.24...v4.25.25](https://github.com/softvisio/zcli/compare/v4.25.24...v4.25.25)
+
 ### v4.25.24 (2026-12-18)
 
 **Other changes**:
