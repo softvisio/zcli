@@ -1,5 +1,21 @@
 # Changelog
 
+### v4.25.26 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix changelog title (● [3adb5f3](https://github.com/softvisio/zcli/commit/3adb5f39); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename changelog text output option to markdown (● [c8cc9c2](https://github.com/softvisio/zcli/commit/c8cc9c20); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [bf69cb3](https://github.com/softvisio/zcli/commit/bf69cb32); 👬 zdm)
+
+Compare with the previous release: [v4.25.25...v4.25.26](https://github.com/softvisio/zcli/compare/v4.25.25...v4.25.26)
+
 ### v4.25.25 (2026-12-19)
 
 **Bug fixes**:
