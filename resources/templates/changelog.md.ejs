@@ -12,7 +12,7 @@ See the list of the breaking changes below for details.
 **<%- group.name %>**:
 <%_ for ( const change of group.changes ) { -%>
 
-- <%- change.getChangelogSubject( { "withSemanticVersionType": group.productionChange, "withCommits": true } ) %>
+- <%- change.getChangelogSubject( { "withSemanticVersionType": group.productionChange } ) %>
 <%_ if ( group.showAnnotatiion && change.bodyText ) { -%>
 
 <%- change.bodyText.replaceAll( /^(?!$)/gm, " ".repeat( 4 ) ) %>
