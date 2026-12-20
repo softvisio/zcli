@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.25.27 (2026-12-20)
+
+**Bug fixes**:
+
+- \[PATCH] fix: guard missing package tag data in dependency updates (● [f916332](https://github.com/softvisio/zcli/commit/f916332e); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [7f616d2](https://github.com/softvisio/zcli/commit/7f616d20); 👬 zdm)
+
+Compare with the previous release: [v4.25.26...v4.25.27](https://github.com/softvisio/zcli/compare/v4.25.26...v4.25.27)
+
 ### v4.25.26 (2026-12-19)
 
 **Bug fixes**:
