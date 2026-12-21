@@ -1,5 +1,27 @@
 # Changelog
 
+### v4.26.0 (2026-12-21)
+
+**New features**:
+
+- \[MINOR] feat: add stable release option (● [302f3e1](https://github.com/softvisio/zcli/commit/302f3e19); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fall back to the previous stable release for changelogs (● [05fb676](https://github.com/softvisio/zcli/commit/05fb6760); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: simplify next version type selection (● [9f276f4](https://github.com/softvisio/zcli/commit/9f276f4e); 👬 zdm)
+
+**Other changes**:
+
+- chore: remove extra blank line (● [88e2bde](https://github.com/softvisio/zcli/commit/88e2bde4); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [8e5bf9b](https://github.com/softvisio/zcli/commit/8e5bf9bb); 👬 zdm)
+
+Compare with the previous release: [v4.25.27...v4.26.0](https://github.com/softvisio/zcli/compare/v4.25.27...v4.26.0)
+
 ### v4.25.27 (2026-12-20)
 
 **Bug fixes**:
