@@ -20,6 +20,11 @@ const spec = {
             "title": "Get package status",
             "module": () => new URL( "../lib/commands/status.js", import.meta.url ),
         },
+        "branches": {
+            "short": "b",
+            "title": "Get package branches status",
+            "module": () => new URL( "../lib/commands/branches.js", import.meta.url ),
+        },
         "log": {
             "short": "l",
             "title": "Get changelog for unreleased changes",
