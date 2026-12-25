@@ -1,5 +1,27 @@
 # Changelog
 
+### v4.27.0 (2026-12-25)
+
+**New features**:
+
+- \[MINOR] feat: add branches command (● [57ffe22](https://github.com/softvisio/zcli/commit/57ffe220), [234870e](https://github.com/softvisio/zcli/commit/234870e4); 👬 zdm)
+
+- \[MINOR] feat: add localization status command (● [8bc5691](https://github.com/softvisio/zcli/commit/8bc56919); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: make reserved vue component names case-sensitive (● [936c677](https://github.com/softvisio/zcli/commit/936c6772); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: update status command options (● [6ec2325](https://github.com/softvisio/zcli/commit/6ec23259); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [2e7d253](https://github.com/softvisio/zcli/commit/2e7d2537), [bc4a3e0](https://github.com/softvisio/zcli/commit/bc4a3e0c); 👬 zdm)
+
+Compare with the previous release: [v4.26.1...v4.27.0](https://github.com/softvisio/zcli/compare/v4.26.1...v4.27.0)
+
 ### v4.26.1 (2026-12-22)
 
 **Other changes**:
