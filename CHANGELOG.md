@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.27.2 (2026-12-25)
+
+**Bug fixes**:
+
+- \[PATCH] fix: await package file reads before checking architecture (● [d886bb5](https://github.com/softvisio/zcli/commit/d886bb53); 👬 zdm)
+
+Compare with the previous release: [v4.27.1...v4.27.2](https://github.com/softvisio/zcli/compare/v4.27.1...v4.27.2)
+
 ### v4.27.1 (2026-12-25)
 
 **Other changes**:
