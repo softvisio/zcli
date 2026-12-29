@@ -1,5 +1,21 @@
 # Changelog
 
+### v4.27.3 (2026-12-29)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct sh parser diagnostic position fields (● [54ad846](https://github.com/softvisio/zcli/commit/54ad846a); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update html-minifier-terser to 8.0.0 (● [f567ff4](https://github.com/softvisio/zcli/commit/f567ff4a); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [04525a7](https://github.com/softvisio/zcli/commit/04525a72), [f162f78](https://github.com/softvisio/zcli/commit/f162f78e), [a8a972c](https://github.com/softvisio/zcli/commit/a8a972c8), [d08e0e4](https://github.com/softvisio/zcli/commit/d08e0e4e), [e962513](https://github.com/softvisio/zcli/commit/e962513d), and more...; 👬 zdm)
+
+- chore(deps): update prettier-plugin-sh to 0.21.0 (● [f9da8c2](https://github.com/softvisio/zcli/commit/f9da8c20); 👬 zdm)
+
+Compare with the previous release: [v4.27.2...v4.27.3](https://github.com/softvisio/zcli/compare/v4.27.2...v4.27.3)
+
 ### v4.27.2 (2026-12-25)
 
 **Bug fixes**:
