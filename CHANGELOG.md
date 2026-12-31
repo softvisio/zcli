@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.27.5 (2026-12-31)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [31b02ab](https://github.com/softvisio/zcli/commit/31b02ab4); 👬 zdm)
+
+Compare with the previous release: [v4.27.4...v4.27.5](https://github.com/softvisio/zcli/compare/v4.27.4...v4.27.5)
+
 ### v4.27.4 (2026-12-31)
 
 **Other changes**:
