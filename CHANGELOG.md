@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.27.8 (2027-01-02)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update lint report (● [32a7144](https://github.com/softvisio/zcli/commit/32a71447), [e33fc61](https://github.com/softvisio/zcli/commit/e33fc61f); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [7f8cdb3](https://github.com/softvisio/zcli/commit/7f8cdb3c), [7a4d0f4](https://github.com/softvisio/zcli/commit/7a4d0f4e); 👬 zdm)
+
+Compare with the previous release: [v4.27.7...v4.27.8](https://github.com/softvisio/zcli/compare/v4.27.7...v4.27.8)
+
 ### v4.27.7 (2027-01-01)
 
 **Other changes**:
